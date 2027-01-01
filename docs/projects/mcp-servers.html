@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCP servers for an AI agent, Naveen S</title>
+<meta name="description" content="Two MCP servers, scoped access across six repositories, and a test suite that checks the agent picks the right tool.">
+<meta property="og:title" content="MCP servers for an AI agent, Naveen S">
+<meta property="og:description" content="Two MCP servers, scoped access across six repositories, and a test suite that checks the agent picks the right tool.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e2bd48">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top band">
+<a class="name" href="../index.html">Naveen S</a>
+<nav aria-label="Main"><a href="../work.html" aria-current="page">Work</a><a href="../resume.html">Resume</a><a href="../index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<article>
+<section class="band head"><p><a href="../work.html">All work</a></p><h1>MCP servers for an AI agent</h1><p>Two MCP servers, scoped access across six repositories, and a test suite that checks the agent picks the right tool.</p>
+<dl><div><dt>When</dt><dd>Aug to Oct 2026</dd></div><div><dt>Status</dt><dd>Released</dd></div><div><dt>Built with</dt><dd>MCP, Python, Ruby on Rails, LLM evaluation, Docker, Helm</dd></div></dl></section>
+<section class="band need"><h2>The need</h2><p>An AI agent looks up companies, relationships and addresses through two MCP servers. Tool descriptions were incomplete, access scope needed tightening, and nothing tested whether the agent picks the right tool.</p></section>
+<section class="band draw"><h2>How it fits together</h2><figure class="diagram"><div class="scroll" tabindex="0" role="group" aria-label="Architecture diagram"><svg viewBox="0 0 768 442" style="max-width:883px" role="img" aria-label="MCP servers for an AI agent. Links: AI agent to Company MCP server, AI agent to Address MCP server, Tool-choice evaluation to Company MCP server, Tool-choice evaluation to Address MCP server, Company MCP server to Company service, Address MCP server to Address service, Company service to User service, Address service to User service."><g><rect x="280" y="6" width="208" height="64" rx="4"/><text class="t" x="384" y="44">AI agent</text></g><g><rect x="6" y="128" width="208" height="64" rx="4"/><text class="t" x="110" y="156">Company MCP server</text><text class="n" x="110" y="176">company tools</text></g><g><rect x="280" y="128" width="208" height="64" rx="4"/><text class="t" x="384" y="156">Tool-choice evaluation</text><text class="n" x="384" y="176">reads schemas only</text></g><g><rect x="554" y="128" width="208" height="64" rx="4"/><text class="t" x="658" y="156">Address MCP server</text><text class="n" x="658" y="176">address and place tools</text></g><g><rect x="6" y="250" width="208" height="64" rx="4"/><text class="t" x="110" y="288">Company service</text></g><g><rect x="280" y="372" width="208" height="64" rx="4"/><text class="t" x="384" y="400">User service</text><text class="n" x="384" y="420">scoped token check</text></g><g><rect x="554" y="250" width="208" height="64" rx="4"/><text class="t" x="658" y="288">Address service</text></g><g class="thread"><path d="M384 70C384 99 110 99 110 128"/><circle cx="110" cy="128" r="5"/><path d="M384 70C384 99 658 99 658 128"/><circle cx="658" cy="128" r="5"/><path d="M280 160L214 160"/><circle cx="214" cy="160" r="5"/><path d="M488 160L554 160"/><circle cx="554" cy="160" r="5"/><path d="M110 192C110 221 110 221 110 250"/><circle cx="110" cy="250" r="5"/><path d="M658 192C658 221 658 221 658 250"/><circle cx="658" cy="250" r="5"/><path d="M110 314C110 343 384 343 384 372"/><circle cx="384" cy="372" r="5"/><path d="M658 314C658 343 384 343 384 372"/><circle cx="384" cy="372" r="5"/></g><text class="lab" x="110" y="226">scope</text><text class="lab" x="658" y="226">scope</text></svg></div><figcaption>The access scope travels with every downstream call.</figcaption></figure></section>
+<section class="band two"><div><h2>What I built</h2><ul class="big"><li>Built an evaluation suite that checks which tool the model picks, covering every registered tool at the time.</li><li>Rewrote each tool description as a full contract, checked against the code behind it.</li><li>Added a customer search tool, and removed parameters that did nothing.</li><li>Designed scoped access across six repositories, so an admin session through the agent sees only the connected company.</li><li>Fixed lost sessions in production by moving both servers to stateless HTTP.</li><li>Added build and release pipelines, and ran acceptance testing on 20 tools.</li></ul></div><div><h2>Why I did it this way</h2><ul class="big"><li>The evaluation reads live tool schemas but never runs a tool, so it is safe in any environment.</li><li>Scope is enforced in one central service, not separately in each tool.</li><li>An unknown or missing scope is refused, so mistakes fail safely.</li></ul></div></section>
+</article>
+<a class="band next" href="booking-module.html"><span>Next project</span><strong>Booking module: access, filters, export and tracking</strong></a>
+</main>
+<footer id="contact" class="band contact">
+<div>
+<h2>Have a backend to build, or a workflow an agent could run?</h2>
+<p>Email is the quickest way to reach me. I’m in Chennai, Tamil Nadu.</p>
+</div>
+<div class="reach">
+<a class="mail" href="mailto:naveensiva72@gmail.com">naveensiva72@gmail.com</a>
+<p><a href="https://www.linkedin.com/in/naveen-s-548b7b229">LinkedIn</a><a href="https://github.com/NaveenSiva72">GitHub</a><a href="../resume.html">Resume</a></p>
+</div>
+</footer>
+</body>
+</html>

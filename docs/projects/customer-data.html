@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer data, landing pages and company access, Naveen S</title>
+<meta name="description" content="My first projects: customers created automatically, and a better first screen after sign-in.">
+<meta property="og:title" content="Customer data, landing pages and company access, Naveen S">
+<meta property="og:description" content="My first projects: customers created automatically, and a better first screen after sign-in.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e2bd48">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top band">
+<a class="name" href="../index.html">Naveen S</a>
+<nav aria-label="Main"><a href="../work.html" aria-current="page">Work</a><a href="../resume.html">Resume</a><a href="../index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<article>
+<section class="band head"><p><a href="../work.html">All work</a></p><h1>Customer data, landing pages and company access</h1><p>My first projects: customers created automatically, and a better first screen after sign-in.</p>
+<dl><div><dt>When</dt><dd>Jul 2024 to Jul 2025</dd></div><div><dt>Status</dt><dd>Released</dd></div><div><dt>Built with</dt><dd>Ruby on Rails, SQS, PostgreSQL, Elasticsearch, React</dd></div></dl></section>
+<section class="band need"><h2>The need</h2><p>My first projects covered customer data quality and what a user sees after signing in.</p></section>
+<section class="band draw"><h2>How it fits together</h2><figure class="diagram"><div class="scroll" tabindex="0" role="group" aria-label="Architecture diagram"><svg viewBox="0 0 768 198" style="max-width:883px" role="img" aria-label="Customer data, landing pages and company access. Links: Shipment API to Message queue, Message queue to Worker, Worker to Company service, Company service to Shipment updated."><g><rect x="6" y="6" width="208" height="64" rx="4"/><text class="t" x="110" y="44">Shipment API</text></g><g><rect x="280" y="6" width="208" height="64" rx="4"/><text class="t" x="384" y="34">Message queue</text><text class="n" x="384" y="54">existing message</text></g><g><rect x="554" y="6" width="208" height="64" rx="4"/><text class="t" x="658" y="44">Worker</text></g><g><rect x="554" y="128" width="208" height="64" rx="4"/><text class="t" x="658" y="156">Company service</text><text class="n" x="658" y="176">creates the customer</text></g><g><rect x="280" y="128" width="208" height="64" rx="4"/><text class="t" x="384" y="156">Shipment updated</text><text class="n" x="384" y="176">customer linked</text></g><g class="thread"><path d="M214 38L280 38"/><circle cx="280" cy="38" r="5"/><path d="M488 38L554 38"/><circle cx="554" cy="38" r="5"/><path d="M658 70C658 99 658 99 658 128"/><circle cx="658" cy="128" r="5"/><path d="M554 160L488 160"/><circle cx="488" cy="160" r="5"/></g></svg></div><figcaption>Automatic customer creation.</figcaption></figure></section>
+<section class="band two"><div><h2>What I built</h2><ul class="big"><li>Automatic customer creation: when a shipment arrives with an unknown customer, the system creates the customer and links it.</li><li>Bulk customer API, with duplicate prevention for customer IDs.</li><li>Default landing page: users can choose where they land, within what their license allows.</li><li>Parent and child companies: chosen users can switch between a parent company and its children.</li><li>Address export: fixed duplicate report emails, added customer names, and gave exports their own queue.</li></ul></div><div><h2>Why I did it this way</h2><ul class="big"><li>Customer creation runs in the background, so shipment creation does not wait for it.</li><li>After a design review, I reused an existing message instead of adding a new one. That kept the API fast.</li><li>Company switching is off unless a user group grants it.</li></ul></div></section>
+</article>
+<a class="band next" href="mcp-servers.html"><span>Next project</span><strong>MCP servers for an AI agent</strong></a>
+</main>
+<footer id="contact" class="band contact">
+<div>
+<h2>Have a backend to build, or a workflow an agent could run?</h2>
+<p>Email is the quickest way to reach me. I’m in Chennai, Tamil Nadu.</p>
+</div>
+<div class="reach">
+<a class="mail" href="mailto:naveensiva72@gmail.com">naveensiva72@gmail.com</a>
+<p><a href="https://www.linkedin.com/in/naveen-s-548b7b229">LinkedIn</a><a href="https://github.com/NaveenSiva72">GitHub</a><a href="../resume.html">Resume</a></p>
+</div>
+</footer>
+</body>
+</html>

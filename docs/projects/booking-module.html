@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Booking module: access, filters, export and tracking, Naveen S</title>
+<meta name="description" content="Licensing and permissions on 77 endpoints, shared saved filters, CSV export, and tracking that starts on its own.">
+<meta property="og:title" content="Booking module: access, filters, export and tracking, Naveen S">
+<meta property="og:description" content="Licensing and permissions on 77 endpoints, shared saved filters, CSV export, and tracking that starts on its own.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e2bd48">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top band">
+<a class="name" href="../index.html">Naveen S</a>
+<nav aria-label="Main"><a href="../work.html" aria-current="page">Work</a><a href="../resume.html">Resume</a><a href="../index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<article>
+<section class="band head"><p><a href="../work.html">All work</a></p><h1>Booking module: access, filters, export and tracking</h1><p>Licensing and permissions on 77 endpoints, shared saved filters, CSV export, and tracking that starts on its own.</p>
+<dl><div><dt>When</dt><dd>Oct to Dec 2026</dd></div><div><dt>Status</dt><dd>Done, with live tracking times in progress</dd></div><div><dt>Built with</dt><dd>Java, Spring Boot, PostgreSQL, Kafka, React, Ruby on Rails, Helm, ArgoCD</dd></div></dl></section>
+<section class="band need"><h2>The need</h2><p>A shipment booking module had no license switch or page permissions. Users could not save filters, choose columns or export the list, and confirmed bookings did not start tracking on their own.</p></section>
+<section class="band draw"><h2>How it fits together</h2><figure class="diagram"><div class="scroll" tabindex="0" role="group" aria-label="Architecture diagram"><svg viewBox="0 0 768 442" style="max-width:883px" role="img" aria-label="Booking module: access, filters, export and tracking. Links: Booking frontend to Booking service, Admin frontend to User service, Admin frontend to Company service, Booking service to User service, Booking service to PostgreSQL, Booking service to Report service, Booking service to Tracking service, Tracking service to Event consumer."><g><rect x="6" y="6" width="208" height="64" rx="4"/><text class="t" x="110" y="34">Booking frontend</text><text class="n" x="110" y="54">pages, export, guards</text></g><g><rect x="554" y="6" width="208" height="64" rx="4"/><text class="t" x="658" y="34">Admin frontend</text><text class="n" x="658" y="54">groups and licenses</text></g><g><rect x="6" y="128" width="208" height="64" rx="4"/><text class="t" x="110" y="156">Booking service</text><text class="n" x="110" y="176">filters, columns, shipments</text></g><g><rect x="280" y="128" width="208" height="64" rx="4"/><text class="t" x="384" y="156">User service</text><text class="n" x="384" y="176">permissions</text></g><g><rect x="554" y="128" width="208" height="64" rx="4"/><text class="t" x="658" y="156">Company service</text><text class="n" x="658" y="176">product license</text></g><g><rect x="6" y="250" width="208" height="64" rx="4"/><text class="t" x="110" y="278">PostgreSQL</text><text class="n" x="110" y="298">tenant filter, row security</text></g><g><rect x="280" y="250" width="208" height="64" rx="4"/><text class="t" x="384" y="278">Report service</text><text class="n" x="384" y="298">builds and emails the CSV</text></g><g><rect x="554" y="250" width="208" height="64" rx="4"/><text class="t" x="658" y="278">Tracking service</text><text class="n" x="658" y="298">one shipment per container</text></g><g class="open"><rect x="280" y="372" width="208" height="64" rx="4"/><text class="t" x="384" y="400">Event consumer</text><text class="n" x="384" y="420">in progress</text></g><g class="thread"><path d="M110 70C110 99 110 99 110 128"/><circle cx="110" cy="128" r="5"/><path d="M658 70C658 99 384 99 384 128"/><circle cx="384" cy="128" r="5"/><path d="M658 70C658 99 658 99 658 128"/><circle cx="658" cy="128" r="5"/><path d="M214 160L280 160"/><circle cx="280" cy="160" r="5"/><path d="M110 192C110 221 110 221 110 250"/><circle cx="110" cy="250" r="5"/><path d="M110 192C110 221 384 221 384 250"/><circle cx="384" cy="250" r="5"/><path d="M110 192C110 221 658 221 658 250"/><circle cx="658" cy="250" r="5"/><path d="M658 314C658 343 384 343 384 372"/><circle cx="384" cy="372" r="5"/></g><text class="lab" x="521" y="348">times</text></svg></div><figcaption>Services I changed. The dashed box is in progress.</figcaption></figure></section>
+<section class="band two"><div><h2>What I built</h2><ul class="big"><li>License and permissions: a new product license, a permission module in user groups, checks on 77 API endpoints, and matching page and button guards in the frontend.</li><li>Document permissions: a separate set for viewing and managing booking documents.</li><li>Saved filters: private, organisation-wide and selected-group sharing, with one default per user. I wrote the design, three tables and five endpoints.</li><li>Column layouts: a grouped column catalog, a saved layout per user, and a column the user can pin.</li><li>CSV export by email, at booking and document level, with the same labels users see on screen.</li><li>Automatic tracking: one tracking shipment per container once a booking is confirmed.</li><li>Tracking times (in progress): estimated and actual departure and arrival times flow back to the booking.</li></ul></div><div><h2>Why I did it this way</h2><ul class="big"><li>Every query filters by tenant explicitly. Database row-level security is a second layer.</li><li>I measured the filter query with and without extra indexes on 200,000 test rows, then removed the ones that did not help.</li><li>Shipment creation is safe to repeat. A row is claimed before the remote call, and failed or stale rows are retried.</li><li>Each time field is updated only when a new value exists, so an empty message never clears good data.</li></ul></div></section>
+</article>
+<a class="band next" href="kafka-migration.html"><span>Next project</span><strong>Kafka client migration</strong></a>
+</main>
+<footer id="contact" class="band contact">
+<div>
+<h2>Have a backend to build, or a workflow an agent could run?</h2>
+<p>Email is the quickest way to reach me. I’m in Chennai, Tamil Nadu.</p>
+</div>
+<div class="reach">
+<a class="mail" href="mailto:naveensiva72@gmail.com">naveensiva72@gmail.com</a>
+<p><a href="https://www.linkedin.com/in/naveen-s-548b7b229">LinkedIn</a><a href="https://github.com/NaveenSiva72">GitHub</a><a href="../resume.html">Resume</a></p>
+</div>
+</footer>
+</body>
+</html>

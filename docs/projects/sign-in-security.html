@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign-in and account security, Naveen S</title>
+<meta name="description" content="Bot protection, one-time SSO tokens, and machine accounts that sign requests instead of using passwords.">
+<meta property="og:title" content="Sign-in and account security, Naveen S">
+<meta property="og:description" content="Bot protection, one-time SSO tokens, and machine accounts that sign requests instead of using passwords.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e2bd48">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top band">
+<a class="name" href="../index.html">Naveen S</a>
+<nav aria-label="Main"><a href="../work.html" aria-current="page">Work</a><a href="../resume.html">Resume</a><a href="../index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<article>
+<section class="band head"><p><a href="../work.html">All work</a></p><h1>Sign-in and account security</h1><p>Bot protection, one-time SSO tokens, and machine accounts that sign requests instead of using passwords.</p>
+<dl><div><dt>When</dt><dd>Sep 2025 to Dec 2026</dd></div><div><dt>Status</dt><dd>Released, with the SSO group setting in acceptance testing</dd></div><div><dt>Built with</dt><dd>Ruby on Rails, SAML 2.0, OpenID Connect, JWT, HMAC, Redis, React</dd></div></dl></section>
+<section class="band need"><h2>The need</h2><p>Sign-in needed stronger controls without breaking single sign-on, mobile users or other services.</p></section>
+<section class="band draw"><h2>How it fits together</h2><figure class="diagram"><div class="scroll" tabindex="0" role="group" aria-label="Architecture diagram"><svg viewBox="0 0 768 320" style="max-width:883px" role="img" aria-label="Sign-in and account security. Links: Browser to User service, Identity provider to User service, Machine client to User service, User service to Redis, User service to PostgreSQL, User service to Company service."><g><rect x="6" y="6" width="208" height="64" rx="4"/><text class="t" x="110" y="44">Browser</text></g><g><rect x="280" y="6" width="208" height="64" rx="4"/><text class="t" x="384" y="34">Identity provider</text><text class="n" x="384" y="54">SAML or OIDC</text></g><g><rect x="554" y="6" width="208" height="64" rx="4"/><text class="t" x="658" y="34">Machine client</text><text class="n" x="658" y="54">signed request</text></g><g><rect x="280" y="128" width="208" height="64" rx="4"/><text class="t" x="384" y="156">User service</text><text class="n" x="384" y="176">sign-in, SSO, service sessions</text></g><g><rect x="6" y="250" width="208" height="64" rx="4"/><text class="t" x="110" y="278">Redis</text><text class="n" x="110" y="298">one-time tokens, limits</text></g><g><rect x="280" y="250" width="208" height="64" rx="4"/><text class="t" x="384" y="278">PostgreSQL</text><text class="n" x="384" y="298">users and devices</text></g><g><rect x="554" y="250" width="208" height="64" rx="4"/><text class="t" x="658" y="278">Company service</text><text class="n" x="658" y="298">SSO settings</text></g><g class="thread"><path d="M110 70C110 99 384 99 384 128"/><circle cx="384" cy="128" r="5"/><path d="M384 70C384 99 384 99 384 128"/><circle cx="384" cy="128" r="5"/><path d="M658 70C658 99 384 99 384 128"/><circle cx="384" cy="128" r="5"/><path d="M384 192C384 221 110 221 110 250"/><circle cx="110" cy="250" r="5"/><path d="M384 192C384 221 384 221 384 250"/><circle cx="384" cy="250" r="5"/><path d="M384 192C384 221 658 221 658 250"/><circle cx="658" cy="250" r="5"/></g><text class="lab" x="247" y="104">one-time token</text><text class="lab" x="521" y="104">HMAC</text></svg></div><figcaption>Sign-in paths I added or hardened.</figcaption></figure></section>
+<section class="band two"><div><h2>What I built</h2><ul class="big"><li>Bot protection: reCAPTCHA v3 on web sign-in.</li><li>Audit and limits: logging on sign-in, and a limit on device sessions per user.</li><li>One-time SSO token: single use, short-lived, sent in a POST body, never cached or logged.</li><li>Service accounts: machine sign-in with a signed request instead of a password, with replay protection, rate limits and instant revocation.</li><li>SSO group setting: a login no longer overwrites a user group that an admin has set.</li></ul></div><div><h2>Why I did it this way</h2><ul class="big"><li>A service account can never be an admin.</li><li>The new SSO setting refuses no login that worked before.</li></ul></div></section>
+</article>
+<a class="band next" href="bulk-upload.html"><span>Next project</span><strong>Bulk upload for users, groups and roles</strong></a>
+</main>
+<footer id="contact" class="band contact">
+<div>
+<h2>Have a backend to build, or a workflow an agent could run?</h2>
+<p>Email is the quickest way to reach me. I’m in Chennai, Tamil Nadu.</p>
+</div>
+<div class="reach">
+<a class="mail" href="mailto:naveensiva72@gmail.com">naveensiva72@gmail.com</a>
+<p><a href="https://www.linkedin.com/in/naveen-s-548b7b229">LinkedIn</a><a href="https://github.com/NaveenSiva72">GitHub</a><a href="../resume.html">Resume</a></p>
+</div>
+</footer>
+</body>
+</html>
