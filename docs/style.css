@@ -64,7 +64,7 @@ h1 { letter-spacing: -.02em; }
 .hexlink, .btn, .drop { transition: transform .25s ease; }
 .hexlink:hover, .btn:hover { transform: translateY(-4px); }
 .btn:hover .drop { transform: translateY(3px); }
-.portrait svg { display: block; width: 100%; max-width: 520px; max-height: 640px; margin: 0 auto; overflow: visible; }
+.portrait svg { display: block; width: 76%; max-width: 390px; margin: 0 auto; overflow: visible; }
 .hexin { fill: var(--fill); }
 @media (max-width: 480px) { .actions { gap: 10px; } .btn { padding: 0 12px; gap: 8px; font-size: 16px; } }
 
