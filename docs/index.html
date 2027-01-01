@@ -3,102 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Naveen S, software engineer</title>
-<meta name="description" content="Software engineer in Chennai building Java backends, and AI agents that debug and test them.">
-<meta property="og:title" content="Naveen S, software engineer">
-<meta property="og:description" content="Software engineer in Chennai building Java backends, and AI agents that debug and test them.">
+<title>Naveen S, Software Engineer</title>
+<meta name="description" content="I build Java backends, and AI agents that debug and test them. Based in Chennai, working at FourKites.">
+<meta property="og:title" content="Naveen S, Software Engineer">
+<meta property="og:description" content="I build Java backends, and AI agents that debug and test them. Based in Chennai, working at FourKites.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#e2bd48">
+<meta name="theme-color" content="#1b2029">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.theme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<script src="script.js" defer></script>
 </head>
-<body class="home">
-<a class="skip" href="#main">Skip to content</a>
-<header class="top band">
-<a class="name" href="index.html">Naveen S</a>
-<nav aria-label="Main"><a href="work.html">Work</a><a href="resume.html">Resume</a><a href="index.html#about">About</a><a href="#contact">Contact</a></nav>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<canvas id="trail" aria-hidden="true"></canvas>
+
+<header>
+<div class="bar">
+<a class="name" href="#home">Naveen <span>S</span></a>
+<div class="tools">
+<nav class="wide" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+<button id="theme" type="button" aria-label="Switch to light"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="drawer">Menu</button>
+</div>
+</div>
+<nav id="drawer" aria-label="Menu" hidden><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
 </header>
-<main id="main">
-<section class="hero">
-<div class="say">
-<h1>I’m Naveen. I build Java backends, and AI agents that debug and test them.</h1>
-<p>Software engineer at FourKites in Chennai, working on the user, company and location services behind a logistics platform.</p>
-<p class="acts"><a class="btn" href="work.html">See my work</a><a class="btn line" href="resume.html">Read my resume</a></p>
+
+<main>
+<section id="home">
+<div class="hello" data-leave="left">
+<h1><span class="line small"><span class="up" style="animation-delay:.1s">Hello, <em>I’m</em></span></span> <span class="line big"><span class="sr">Naveen S</span><span class="up" aria-hidden="true" style="animation-delay:0.25s">N</span><span class="up" aria-hidden="true" style="animation-delay:0.31s">a</span><span class="up" aria-hidden="true" style="animation-delay:0.37s">v</span><span class="up" aria-hidden="true" style="animation-delay:0.43s">e</span><span class="up" aria-hidden="true" style="animation-delay:0.49s">e</span><span class="up" aria-hidden="true" style="animation-delay:0.55s">n</span><span class="up" aria-hidden="true" style="animation-delay:0.61s"> </span><span class="up" aria-hidden="true" style="animation-delay:0.67s">S</span></span></h1>
+<p class="line small role"><span class="up" style="animation-delay:.75s">Software Engineer</span></p>
+<p class="rise soft intro" style="animation-delay:1s">I build Java backends, and AI agents that debug and test them. Based in Chennai, working at FourKites.</p>
+<p class="rise actions" style="animation-delay:1.15s"><a class="btn solid" href="assets/Naveen-S-Resume.pdf" download>Download resume<svg class="drop" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="#contact">Let’s talk</a></p>
+<div class="rise links" style="animation-delay:1.3s"><a class="hexlink" href="https://github.com/NaveenSiva72" aria-label="GitHub"><svg viewBox="0 0 48 52" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="mark" transform="translate(14 16) scale(.835)" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a><a class="hexlink" href="https://www.linkedin.com/in/naveen-s-548b7b229" aria-label="LinkedIn"><svg viewBox="0 0 48 52" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="mark" transform="translate(14 16) scale(.835)" d="M2 8h4.6v14H2zM4.3 1.5a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM9.5 8h4.4v2c.7-1.2 2.2-2.3 4.3-2.3 4.3 0 5 2.8 5 6.4V22h-4.6v-7c0-1.7 0-3.5-2.2-3.5s-2.4 1.7-2.4 3.4V22H9.5z"/></svg></a><a class="hexlink" href="mailto:naveensiva72@gmail.com" aria-label="Email"><svg viewBox="0 0 48 52" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="mark" transform="translate(14 16) scale(.835)" d="M1 4h22v1.6l-11 7-11-7zM1 8.4l11 7 11-7V20H1z"/></svg></a></div>
 </div>
-<img src="assets/naveen-garden.webp" width="2000" height="1125" alt="Naveen in a mustard polo shirt, sitting on a carved driftwood bench in front of large green leaves" fetchpriority="high">
+<div class="portrait" data-leave="right">
+<svg viewBox="238 66 568 704" role="img" aria-label="Naveen in round glasses and a blue shirt, in front of a green hexagon">
+<defs><clipPath id="cut"><path d="M260 -100H784L784.0 577.2Q784 606.2 758.9 620.7L547.1 743.0Q522 757.5 496.9 743.0L285.1 620.7Q260 606.2 260.0 577.2Z"/></clipPath></defs>
+<g id="hex"><path class="hexin" d="M496.9 167.0Q522 152.5 547.1 167.0L758.9 289.3Q784 303.8 784.0 332.8L784.0 577.2Q784 606.2 758.9 620.7L547.1 743.0Q522 757.5 496.9 743.0L285.1 620.7Q260 606.2 260.0 577.2L260.0 332.8Q260 303.8 285.1 289.3Z"/></g>
+<g clip-path="url(#cut)"><g id="pic"><image class="picin" href="assets/naveen.webp" width="800" height="800"/></g></g>
+</svg>
+</div>
 </section>
 
-<section class="band totals" aria-label="Work in numbers">
-<dl><div><dt>pull requests merged</dt><dd>539</dd></div><div><dt>code reviews</dt><dd>814</dd></div><div><dt>tasks completed</dt><dd>509</dd></div><div><dt>root-cause analyses</dt><dd>27</dd></div></dl>
-<p>At FourKites, July 2024 to December 2026</p>
-</section>
-
-<section class="band lead">
+<section id="about" class="split">
+<h2 data-move="left">About</h2>
 <div>
-<h2>MCP servers for an AI agent</h2>
-<p>An AI agent looks up companies, relationships and addresses through two MCP servers. Tool descriptions were incomplete, access scope needed tightening, and nothing tested whether the agent picks the right tool.</p>
-<p>I built the evaluation suite, rewrote every tool description as a contract, and designed access so that an unknown scope is refused.</p>
-<p><a class="btn" href="projects/mcp-servers.html">Read the case study</a></p>
+<p class="lead" data-move="right">I have 2.5+ years of experience in Java backend and AI automation. I joined FourKites as an intern in 2023, and now own its core user, company and location services.</p>
+<p class="soft more" data-move="right">I like taking a feature all the way: the design, the code, the tests and the rollout. I also mentor interns, and help them ship production code within their first few weeks.</p>
+<div class="study" data-move="right"><h3>Education</h3><p><strong>B.Tech., Information Technology, 2020 to 2024</strong></p><p class="soft">Sri Krishna College of Engineering and Technology, Coimbatore</p></div>
 </div>
-<figure class="diagram"><div class="scroll" tabindex="0" role="group" aria-label="Architecture diagram"><svg viewBox="0 0 768 442" style="max-width:883px" role="img" aria-label="MCP servers for an AI agent. Links: AI agent to Company MCP server, AI agent to Address MCP server, Tool-choice evaluation to Company MCP server, Tool-choice evaluation to Address MCP server, Company MCP server to Company service, Address MCP server to Address service, Company service to User service, Address service to User service."><g><rect x="280" y="6" width="208" height="64" rx="4"/><text class="t" x="384" y="44">AI agent</text></g><g><rect x="6" y="128" width="208" height="64" rx="4"/><text class="t" x="110" y="156">Company MCP server</text><text class="n" x="110" y="176">company tools</text></g><g><rect x="280" y="128" width="208" height="64" rx="4"/><text class="t" x="384" y="156">Tool-choice evaluation</text><text class="n" x="384" y="176">reads schemas only</text></g><g><rect x="554" y="128" width="208" height="64" rx="4"/><text class="t" x="658" y="156">Address MCP server</text><text class="n" x="658" y="176">address and place tools</text></g><g><rect x="6" y="250" width="208" height="64" rx="4"/><text class="t" x="110" y="288">Company service</text></g><g><rect x="280" y="372" width="208" height="64" rx="4"/><text class="t" x="384" y="400">User service</text><text class="n" x="384" y="420">scoped token check</text></g><g><rect x="554" y="250" width="208" height="64" rx="4"/><text class="t" x="658" y="288">Address service</text></g><g class="thread"><path d="M384 70C384 99 110 99 110 128"/><circle cx="110" cy="128" r="5"/><path d="M384 70C384 99 658 99 658 128"/><circle cx="658" cy="128" r="5"/><path d="M280 160L214 160"/><circle cx="214" cy="160" r="5"/><path d="M488 160L554 160"/><circle cx="554" cy="160" r="5"/><path d="M110 192C110 221 110 221 110 250"/><circle cx="110" cy="250" r="5"/><path d="M658 192C658 221 658 221 658 250"/><circle cx="658" cy="250" r="5"/><path d="M110 314C110 343 384 343 384 372"/><circle cx="384" cy="372" r="5"/><path d="M658 314C658 343 384 343 384 372"/><circle cx="384" cy="372" r="5"/></g><text class="lab" x="110" y="226">scope</text><text class="lab" x="658" y="226">scope</text></svg></div><figcaption>The access scope travels with every downstream call.</figcaption></figure>
 </section>
 
-<section class="band">
-<div class="split"><h2>More projects</h2><p><a href="work.html">See all 10</a></p></div>
-<ol class="rows"><li><a href="projects/booking-module.html"><span class="when">Oct to Dec 2026</span><span class="what"><strong>Booking module: access, filters, export and tracking</strong><span>Licensing and permissions on 77 endpoints, shared saved filters, CSV export, and tracking that starts on its own.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="projects/kafka-migration.html"><span class="when">Aug to Sep 2026</span><span class="what"><strong>Kafka client migration</strong><span>Three services moved to a new Kafka client behind a feature flag, with a way back at every step.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="projects/sign-in-security.html"><span class="when">Sep 2025 to Dec 2026</span><span class="what"><strong>Sign-in and account security</strong><span>Bot protection, one-time SSO tokens, and machine accounts that sign requests instead of using passwords.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="projects/bulk-upload.html"><span class="when">Jun to Aug 2026</span><span class="what"><strong>Bulk upload for users, groups and roles</strong><span>An orchestrator splits a CSV into batches, and Kafka workers create the records.</span></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ol>
-</section>
-
-<section class="band agents">
-<h2>Agents I built so engineers don’t have to do it by hand</h2>
-<ol><li><span>A new bug is filed</span><strong>RCA bot</strong><span>Reads the repo, logs and internal context, then reports what likely broke.</span></li><li><span>A change is ready for release</span><strong>UAT agent</strong><span>Checks it against the product acceptance criteria.</span></li><li><span>Code changes</span><strong>Test automation agent</strong><span>Opens a pull request with the acceptance tests.</span></li><li><span>A Jira ticket is written</span><strong>Test case generator</strong><span>Writes the test cases and attaches them to the ticket.</span></li></ol>
-</section>
-
-<section class="band">
-<h2>What changed after</h2>
-<div class="change">
-<div><h3>Deployment time</h3>
-<p class="bar"><i style="width:100%"></i><b>45 min</b></p><p class="bar now"><i style="width:17.8%"></i><b>8 min</b></p></div>
-<div><h3>Automated test coverage, Tier-1 services</h3>
-<p class="bar"><i style="width:10%"></i><b>10%</b></p><p class="bar now"><i style="width:97%"></i><b>97%</b></p></div>
+<section id="experience">
+<h2 data-move="left">Experience</h2>
+<article class="split job">
+<div data-move="left"><div class="stay"><h3>Software Engineer</h3><p>FourKites, Chennai</p><p class="soft">Jul 2024 to present</p></div></div>
+<div class="rail">
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">AI and automation</h4>
+<div class="items">
+<div data-move="right"><h5>MCP servers for an AI agent</h5><p>Two servers with scoped access across six repositories, and a test suite that checks the agent picks the right tool.</p></div>
+<div data-move="right"><h5>RCA bot</h5><p>When a bug is filed, it reads the repo, logs and internal context, then reports what likely broke.</p></div>
+<div data-move="right"><h5>UAT agent</h5><p>Checks each change against the product acceptance criteria before release.</p></div>
+<div data-move="right"><h5>Test writing agents</h5><p>One opens pull requests with acceptance tests. Another writes test cases from Jira tickets.</p></div>
 </div>
-<dl class="facts">
-<div><dt>events a second through a Kafka streaming platform</dt><dd>100K+</dd></div>
-<div><dt>better API performance, from caching, query tuning and async work</dt><dd>75%</dd></div>
-<div><dt>of production search data migrated with zero downtime</dt><dd>10TB+</dd></div>
+</div>
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">Kafka and performance</h4>
+<div class="items">
+<div data-move="right"><h5>Streaming platform</h5><p>Handles 100K+ events per second, with consumer scaling, retries and schema evolution.</p></div>
+<div data-move="right"><h5>Kafka client migration</h5><p>Moved three services on two clouds to a new client, with a way back at every step.</p></div>
+<div data-move="right"><h5>75% faster APIs</h5><p>Redis caching, PostgreSQL query tuning, async processing and connection pooling.</p></div>
+<div data-move="right"><h5>Bulk user upload</h5><p>Designed with Java virtual threads and Kafka, to replace a process that took about 30 minutes per file.</p></div>
+</div>
+</div>
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">Product features</h4>
+<div class="items">
+<div data-move="right"><h5>Booking module</h5><p>Permissions on 77 endpoints, shared saved filters, CSV export and automatic container tracking.</p></div>
+<div data-move="right"><h5>Contact graph</h5><p>Contacts linked to carriers, customers, suppliers and places in Neo4j, in step with PostgreSQL.</p></div>
+<div data-move="right"><h5>Customer data</h5><p>A new customer on a shipment is now created and linked automatically.</p></div>
+</div>
+</div>
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">Security and identity</h4>
+<div class="items">
+<div data-move="right"><h5>Safer sign-in</h5><p>Bot protection, audit logs, device limits and one-time SSO tokens.</p></div>
+<div data-move="right"><h5>Service accounts</h5><p>Machines sign their requests instead of using passwords, and access can be revoked instantly.</p></div>
+<div data-move="right"><h5>New identity platform</h5><p>Designed the data sync and single sign-on move to a Java service with Keycloak.</p></div>
+</div>
+</div>
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">Upgrades and cloud</h4>
+<div class="items">
+<div data-move="right"><h5>Ruby 2.7 to 3.4</h5><p>Led the move across 14+ dependent services. Security vulnerabilities fell from 4,736 to 21.</p></div>
+<div data-move="right"><h5>PostgreSQL 13 to 16</h5><p>Upgraded two production databases with zero downtime.</p></div>
+<div data-move="right"><h5>10TB+ Elasticsearch move</h5><p>Moved production data with zero downtime by writing to both clusters.</p></div>
+<div data-move="right"><h5>Kubernetes</h5><p>Moved a backend service from Elastic Beanstalk to EKS, deployed through ArgoCD.</p></div>
+</div>
+</div>
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">Quality and monitoring</h4>
+<div class="items">
+<div data-move="right"><h5>Nightly test pipeline</h5><p>Builds, tests and reports real coverage for 13 services.</p></div>
+<div data-move="right"><h5>Monitoring</h5><p>Dashboards with SigNoz, Prometheus, Grafana, OpenTelemetry and CloudWatch.</p></div>
+<div data-move="right"><h5>Data pipelines</h5><p>Airflow workflows and Snowflake pipelines for analytics and reporting.</p></div>
+</div>
+</div>
+</div>
+</article>
+<article class="split job">
+<div data-move="left"><div class="stay"><h3>Software Engineer Intern</h3><p>FourKites, Chennai</p><p class="soft">Jun 2023 to Jun 2024</p></div></div>
+<div class="rail">
+<div class="topic">
+<svg class="dot" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 0l9 5v10l-9 5-9-5V5z"/></svg>
+<h4 data-move="right">Full-stack work</h4>
+<div class="items">
+<div data-move="right"><h5>Backend and frontend</h5><p>Built REST APIs with Java, Spring Boot and Ruby on Rails, and shipped frontend features.</p></div>
+<div data-move="right"><h5>Test coverage, 10% to 97%</h5><p>Raised automated coverage of the most critical services.</p></div>
+<div data-move="right"><h5>Deployments, 45 minutes to 8</h5><p>Sped up the Jenkins and Docker pipelines.</p></div>
+<div data-move="right"><h5>Alerting chatbot</h5><p>Cut operational overhead by 45%, with fewer false alarms.</p></div>
+<div data-move="right"><h5>30% fewer production bugs</h5><p>Through better testing, debugging and code quality.</p></div>
+<div data-move="right"><h5>Tracing</h5><p>Added distributed tracing and custom metrics with Jaeger.</p></div>
+</div>
+</div>
+</div>
+</article>
+</section>
+
+<section id="skills">
+<h2 data-move="left">Skills</h2>
+<dl class="skills">
+<div data-move="up"><dt>AI and automation</dt><dd>MCP (Model Context Protocol), Claude, AI agent integrations</dd></div>
+<div data-move="up"><dt>Languages</dt><dd>Java, Python, Ruby, SQL</dd></div>
+<div data-move="up"><dt>Backend</dt><dd>Spring Boot, Ruby on Rails, Hibernate, JPA, REST APIs, OAuth, JMS, virtual threads</dd></div>
+<div data-move="up"><dt>Architecture</dt><dd>Microservices, event-driven architecture, distributed systems, HLD and LLD</dd></div>
+<div data-move="up"><dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, DynamoDB, Neo4j, Redis, Elasticsearch, Snowflake, Redshift</dd></div>
+<div data-move="up"><dt>Messaging</dt><dd>Kafka (Streams, Connect), AKHQ, Schema Registry, SQS</dd></div>
+<div data-move="up"><dt>Cloud</dt><dd>AWS (Lambda, EC2, S3, EKS, CloudWatch, SNS, API Gateway, RDS, IAM), Azure (AKS, Service Bus, Monitor, Log Analytics), Kubernetes, Docker, Helm, Terraform</dd></div>
+<div data-move="up"><dt>Delivery and monitoring</dt><dd>GitHub Actions, Jenkins, ArgoCD, Airflow, SigNoz, Prometheus, Grafana, OpenTelemetry, Jaeger, JMeter</dd></div>
+<div data-move="up"><dt>Testing</dt><dd>JUnit, Mockito, Pytest</dd></div>
 </dl>
 </section>
 
-<section class="band bugs">
-<h2>Bugs worth retelling</h2>
-<p>Six of the root causes I’ve tracked down. Guess first, then open one.</p>
-<div><details><summary>A customer upload failed, but the file looked perfect.</summary><p>It began with a hidden byte order mark, which broke the column mapping.</p></details><details><summary>One export was emailed many times.</summary><p>The queue resent the message whenever the work ran longer than seven minutes.</p></details><details><summary>A deleted address kept showing up.</summary><p>It was gone from the database but not from the search index.</p></details><details><summary>Link generation failed for one company.</summary><p>The encoder accepted only plain ASCII, and the name had accented letters.</p></details><details><summary>One address had more than 10,000 versions.</summary><p>One application kept sending changing coordinates.</p></details><details><summary>A carrier code refused to match.</summary><p>It was stored with a trailing space.</p></details></div>
+<section id="achievements">
+<h2 data-move="left">Achievements</h2>
+<div class="awards">
+<div data-move="up"><svg viewBox="0 0 48 52" width="44" height="48" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="cup" d="M17 16h14v7a7 7 0 0 1-14 0zM24 30v5m-6 1h12M17 18h-4c0 4 1 6 4.5 7M31 18h4c0 4-1 6-4.5 7"/></svg><h3>Winner, Smart India Hackathon</h3><p class="soft">Ministry of Culture, 2022</p></div>
+<div data-move="up"><svg viewBox="0 0 48 52" width="44" height="48" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="cup" d="M17 16h14v7a7 7 0 0 1-14 0zM24 30v5m-6 1h12M17 18h-4c0 4 1 6 4.5 7M31 18h4c0 4-1 6-4.5 7"/></svg><h3>Winner, One Step Adoption Hackathon</h3><p class="soft">FourKites</p></div>
+<div data-move="up"><svg viewBox="0 0 48 52" width="44" height="48" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="cup" d="M17 16h14v7a7 7 0 0 1-14 0zM24 30v5m-6 1h12M17 18h-4c0 4 1 6 4.5 7M31 18h4c0 4-1 6-4.5 7"/></svg><h3>TiE Appathon National Hackathon</h3><p class="soft">TiE University, 2022</p></div>
+</div>
+<dl class="totals">
+<div data-move="up"><dt>pull requests merged</dt><dd>539</dd></div>
+<div data-move="up"><dt>code reviews</dt><dd>814</dd></div>
+<div data-move="up"><dt>tasks completed</dt><dd>509</dd></div>
+<div data-move="up"><dt>root-cause analyses</dt><dd>27</dd></div>
+</dl>
 </section>
 
-<section id="about" class="about">
-<img src="assets/naveen-mono.webp" width="923" height="2000" loading="lazy" alt="Black and white portrait of Naveen in sunglasses and a denim shirt, looking to the side">
-<div>
-<h2>About me</h2>
-<p>I joined FourKites as a full-stack intern in June 2023 and became a software engineer a year later. I’m backend-focused, and I also work on frontend, data and deployment.</p>
-<p>I like taking a feature all the way: the design document, the code, the tests and the rollout. I also mentor interns, and help them ship production code in their first few weeks.</p>
-<h3>Education</h3>
-<p>B.Tech., Information Technology<br>Sri Krishna College of Engineering and Technology, Coimbatore<br>2020 to 2024</p>
-<h3>Hackathons</h3>
-<ul><li><strong>Winner, Smart India Hackathon</strong><br>Ministry of Culture, 2022</li><li><strong>Winner, One Step Adoption Hackathon</strong><br>FourKites</li><li><strong>TiE Appathon National Hackathon</strong><br>TiE University, 2022</li></ul>
-</div>
+<section id="contact">
+<h2 data-move="left">Let’s <em>talk</em></h2>
+<div class="reach" data-move="up"><p><a href="mailto:naveensiva72@gmail.com">naveensiva72@gmail.com</a><a href="tel:+916374791168">+91 63747 91168</a></p><div class="links"><a class="hexlink" href="https://github.com/NaveenSiva72" aria-label="GitHub"><svg viewBox="0 0 48 52" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="mark" transform="translate(14 16) scale(.835)" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a><a class="hexlink" href="https://www.linkedin.com/in/naveen-s-548b7b229" aria-label="LinkedIn"><svg viewBox="0 0 48 52" aria-hidden="true"><path class="tile" d="M24 3 44 14.5v23L24 49 4 37.5v-23z"/><path class="mark" transform="translate(14 16) scale(.835)" d="M2 8h4.6v14H2zM4.3 1.5a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM9.5 8h4.4v2c.7-1.2 2.2-2.3 4.3-2.3 4.3 0 5 2.8 5 6.4V22h-4.6v-7c0-1.7 0-3.5-2.2-3.5s-2.4 1.7-2.4 3.4V22H9.5z"/></svg></a></div></div>
 </section>
 </main>
-<footer id="contact" class="band contact">
-<div>
-<h2>Have a backend to build, or a workflow an agent could run?</h2>
-<p>Email is the quickest way to reach me. I’m in Chennai, Tamil Nadu.</p>
-</div>
-<div class="reach">
-<a class="mail" href="mailto:naveensiva72@gmail.com">naveensiva72@gmail.com</a>
-<p><a href="https://www.linkedin.com/in/naveen-s-548b7b229">LinkedIn</a><a href="https://github.com/NaveenSiva72">GitHub</a><a href="resume.html">Resume</a></p>
-</div>
-</footer>
 </body>
 </html>

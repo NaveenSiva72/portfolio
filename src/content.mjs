@@ -2,12 +2,94 @@
 
 export const me = {
   name: 'Naveen S',
-  role: 'Software engineer, Java backend and AI',
-  place: 'Chennai, Tamil Nadu',
+  role: 'Software Engineer',
+  intro: 'I build Java backends, and AI agents that debug and test them. Based in Chennai, working at FourKites.',
   email: 'naveensiva72@gmail.com',
+  phone: '+91 63747 91168',
   linkedin: 'https://www.linkedin.com/in/naveen-s-548b7b229',
   github: 'https://github.com/NaveenSiva72',
+  resume: 'assets/Naveen-S-Resume.pdf',
 };
+
+export const about = {
+  lead: 'I have 2.5+ years of experience in Java backend and AI automation. I joined FourKites as an intern in 2023, and now own its core user, company and location services.',
+  more: 'I like taking a feature all the way: the design, the code, the tests and the rollout. I also mentor interns, and help them ship production code within their first few weeks.',
+  degree: 'B.Tech., Information Technology, 2020 to 2024',
+  college: 'Sri Krishna College of Engineering and Technology, Coimbatore',
+};
+
+// Each job has topics, and each topic has [title, one or two short sentences].
+export const jobs = [
+  {
+    title: 'Software Engineer', org: 'FourKites, Chennai', when: 'Jul 2024 to present',
+    topics: [
+      ['AI and automation', [
+        ['MCP servers for an AI agent', 'Two servers with scoped access across six repositories, and a test suite that checks the agent picks the right tool.'],
+        ['RCA bot', 'When a bug is filed, it reads the repo, logs and internal context, then reports what likely broke.'],
+        ['UAT agent', 'Checks each change against the product acceptance criteria before release.'],
+        ['Test writing agents', 'One opens pull requests with acceptance tests. Another writes test cases from Jira tickets.'],
+      ]],
+      ['Kafka and performance', [
+        ['Streaming platform', 'Handles 100K+ events per second, with consumer scaling, retries and schema evolution.'],
+        ['Kafka client migration', 'Moved three services on two clouds to a new client, with a way back at every step.'],
+        ['75% faster APIs', 'Redis caching, PostgreSQL query tuning, async processing and connection pooling.'],
+        ['Bulk user upload', 'Designed with Java virtual threads and Kafka, to replace a process that took about 30 minutes per file.'],
+      ]],
+      ['Product features', [
+        ['Booking module', 'Permissions on 77 endpoints, shared saved filters, CSV export and automatic container tracking.'],
+        ['Contact graph', 'Contacts linked to carriers, customers, suppliers and places in Neo4j, in step with PostgreSQL.'],
+        ['Customer data', 'A new customer on a shipment is now created and linked automatically.'],
+      ]],
+      ['Security and identity', [
+        ['Safer sign-in', 'Bot protection, audit logs, device limits and one-time SSO tokens.'],
+        ['Service accounts', 'Machines sign their requests instead of using passwords, and access can be revoked instantly.'],
+        ['New identity platform', 'Designed the data sync and single sign-on move to a Java service with Keycloak.'],
+      ]],
+      ['Upgrades and cloud', [
+        ['Ruby 2.7 to 3.4', 'Led the move across 14+ dependent services. Security vulnerabilities fell from 4,736 to 21.'],
+        ['PostgreSQL 13 to 16', 'Upgraded two production databases with zero downtime.'],
+        ['10TB+ Elasticsearch move', 'Moved production data with zero downtime by writing to both clusters.'],
+        ['Kubernetes', 'Moved a backend service from Elastic Beanstalk to EKS, deployed through ArgoCD.'],
+      ]],
+      ['Quality and monitoring', [
+        ['Nightly test pipeline', 'Builds, tests and reports real coverage for 13 services.'],
+        ['Monitoring', 'Dashboards with SigNoz, Prometheus, Grafana, OpenTelemetry and CloudWatch.'],
+        ['Data pipelines', 'Airflow workflows and Snowflake pipelines for analytics and reporting.'],
+      ]],
+    ],
+  },
+  {
+    title: 'Software Engineer Intern', org: 'FourKites, Chennai', when: 'Jun 2023 to Jun 2024',
+    topics: [
+      ['Full-stack work', [
+        ['Backend and frontend', 'Built REST APIs with Java, Spring Boot and Ruby on Rails, and shipped frontend features.'],
+        ['Test coverage, 10% to 97%', 'Raised automated coverage of the most critical services.'],
+        ['Deployments, 45 minutes to 8', 'Sped up the Jenkins and Docker pipelines.'],
+        ['Alerting chatbot', 'Cut operational overhead by 45%, with fewer false alarms.'],
+        ['30% fewer production bugs', 'Through better testing, debugging and code quality.'],
+        ['Tracing', 'Added distributed tracing and custom metrics with Jaeger.'],
+      ]],
+    ],
+  },
+];
+
+export const skills = [
+  ['AI and automation', 'MCP (Model Context Protocol), Claude, AI agent integrations'],
+  ['Languages', 'Java, Python, Ruby, SQL'],
+  ['Backend', 'Spring Boot, Ruby on Rails, Hibernate, JPA, REST APIs, OAuth, JMS, virtual threads'],
+  ['Architecture', 'Microservices, event-driven architecture, distributed systems, HLD and LLD'],
+  ['Databases', 'PostgreSQL, MySQL, MongoDB, DynamoDB, Neo4j, Redis, Elasticsearch, Snowflake, Redshift'],
+  ['Messaging', 'Kafka (Streams, Connect), AKHQ, Schema Registry, SQS'],
+  ['Cloud', 'AWS (Lambda, EC2, S3, EKS, CloudWatch, SNS, API Gateway, RDS, IAM), Azure (AKS, Service Bus, Monitor, Log Analytics), Kubernetes, Docker, Helm, Terraform'],
+  ['Delivery and monitoring', 'GitHub Actions, Jenkins, ArgoCD, Airflow, SigNoz, Prometheus, Grafana, OpenTelemetry, Jaeger, JMeter'],
+  ['Testing', 'JUnit, Mockito, Pytest'],
+];
+
+export const awards = [
+  ['Winner, Smart India Hackathon', 'Ministry of Culture, 2022'],
+  ['Winner, One Step Adoption Hackathon', 'FourKites'],
+  ['TiE Appathon National Hackathon', 'TiE University, 2022'],
+];
 
 export const totals = [
   ['539', 'pull requests merged'],
@@ -15,299 +97,3 @@ export const totals = [
   ['509', 'tasks completed'],
   ['27', 'root-cause analyses'],
 ];
-
-export const agents = [
-  ['A new bug is filed', 'RCA bot', 'Reads the repo, logs and internal context, then reports what likely broke.'],
-  ['A change is ready for release', 'UAT agent', 'Checks it against the product acceptance criteria.'],
-  ['Code changes', 'Test automation agent', 'Opens a pull request with the acceptance tests.'],
-  ['A Jira ticket is written', 'Test case generator', 'Writes the test cases and attaches them to the ticket.'],
-];
-
-export const bugs = [
-  ['A customer upload failed, but the file looked perfect.', 'It began with a hidden byte order mark, which broke the column mapping.'],
-  ['One export was emailed many times.', 'The queue resent the message whenever the work ran longer than seven minutes.'],
-  ['A deleted address kept showing up.', 'It was gone from the database but not from the search index.'],
-  ['Link generation failed for one company.', 'The encoder accepted only plain ASCII, and the name had accented letters.'],
-  ['One address had more than 10,000 versions.', 'One application kept sending changing coordinates.'],
-  ['A carrier code refused to match.', 'It was stored with a trailing space.'],
-];
-
-// Diagram nodes: id: [label, note, column 0-2, row, unfinished?]   links: [from, to, label?]
-export const projects = [
-  {
-    slug: 'mcp-servers', title: 'MCP servers for an AI agent', when: 'Aug to Oct 2026', status: 'Released',
-    line: 'Two MCP servers, scoped access across six repositories, and a test suite that checks the agent picks the right tool.',
-    tech: ['MCP', 'Python', 'Ruby on Rails', 'LLM evaluation', 'Docker', 'Helm'],
-    need: 'An AI agent looks up companies, relationships and addresses through two MCP servers. Tool descriptions were incomplete, access scope needed tightening, and nothing tested whether the agent picks the right tool.',
-    built: [
-      'Built an evaluation suite that checks which tool the model picks, covering every registered tool at the time.',
-      'Rewrote each tool description as a full contract, checked against the code behind it.',
-      'Added a customer search tool, and removed parameters that did nothing.',
-      'Designed scoped access across six repositories, so an admin session through the agent sees only the connected company.',
-      'Fixed lost sessions in production by moving both servers to stateless HTTP.',
-      'Added build and release pipelines, and ran acceptance testing on 20 tools.',
-    ],
-    choices: [
-      'The evaluation reads live tool schemas but never runs a tool, so it is safe in any environment.',
-      'Scope is enforced in one central service, not separately in each tool.',
-      'An unknown or missing scope is refused, so mistakes fail safely.',
-    ],
-    caption: 'The access scope travels with every downstream call.',
-    nodes: { ai: ['AI agent', '', 1, 0], c: ['Company MCP server', 'company tools', 0, 1], e: ['Tool-choice evaluation', 'reads schemas only', 1, 1], a: ['Address MCP server', 'address and place tools', 2, 1], cs: ['Company service', '', 0, 2], us: ['User service', 'scoped token check', 1, 3], as: ['Address service', '', 2, 2] },
-    links: [['ai', 'c'], ['ai', 'a'], ['e', 'c'], ['e', 'a'], ['c', 'cs', 'scope'], ['a', 'as', 'scope'], ['cs', 'us'], ['as', 'us']],
-  },
-  {
-    slug: 'booking-module', title: 'Booking module: access, filters, export and tracking', when: 'Oct to Dec 2026', status: 'Done, with live tracking times in progress',
-    line: 'Licensing and permissions on 77 endpoints, shared saved filters, CSV export, and tracking that starts on its own.',
-    tech: ['Java', 'Spring Boot', 'PostgreSQL', 'Kafka', 'React', 'Ruby on Rails', 'Helm', 'ArgoCD'],
-    need: 'A shipment booking module had no license switch or page permissions. Users could not save filters, choose columns or export the list, and confirmed bookings did not start tracking on their own.',
-    built: [
-      'License and permissions: a new product license, a permission module in user groups, checks on 77 API endpoints, and matching page and button guards in the frontend.',
-      'Document permissions: a separate set for viewing and managing booking documents.',
-      'Saved filters: private, organisation-wide and selected-group sharing, with one default per user. I wrote the design, three tables and five endpoints.',
-      'Column layouts: a grouped column catalog, a saved layout per user, and a column the user can pin.',
-      'CSV export by email, at booking and document level, with the same labels users see on screen.',
-      'Automatic tracking: one tracking shipment per container once a booking is confirmed.',
-      'Tracking times (in progress): estimated and actual departure and arrival times flow back to the booking.',
-    ],
-    choices: [
-      'Every query filters by tenant explicitly. Database row-level security is a second layer.',
-      'I measured the filter query with and without extra indexes on 200,000 test rows, then removed the ones that did not help.',
-      'Shipment creation is safe to repeat. A row is claimed before the remote call, and failed or stale rows are retried.',
-      'Each time field is updated only when a new value exists, so an empty message never clears good data.',
-    ],
-    caption: 'Services I changed. The dashed box is in progress.',
-    nodes: { f: ['Booking frontend', 'pages, export, guards', 0, 0], af: ['Admin frontend', 'groups and licenses', 2, 0], b: ['Booking service', 'filters, columns, shipments', 0, 1], u: ['User service', 'permissions', 1, 1], co: ['Company service', 'product license', 2, 1], db: ['PostgreSQL', 'tenant filter, row security', 0, 2], r: ['Report service', 'builds and emails the CSV', 1, 2], t: ['Tracking service', 'one shipment per container', 2, 2], ev: ['Event consumer', 'in progress', 1, 3, true] },
-    links: [['f', 'b'], ['af', 'u'], ['af', 'co'], ['b', 'u'], ['b', 'db'], ['b', 'r'], ['b', 't'], ['t', 'ev', 'times']],
-  },
-  {
-    slug: 'kafka-migration', title: 'Kafka client migration', when: 'Aug to Sep 2026', status: 'In production: three services, two clouds',
-    line: 'Three services moved to a new Kafka client behind a feature flag, with a way back at every step.',
-    tech: ['Ruby', 'Kafka', 'librdkafka', 'Docker', 'Kubernetes', 'AWS', 'Azure'],
-    need: 'An old Ruby Kafka client was losing broker support. Publish errors were only logged, so a blocked connection could have lost messages silently.',
-    built: [
-      'Raised the project, split the work and ran the rollout.',
-      'Added the new producer behind a feature flag, keeping the old client as the way back.',
-      'Updated the shared libraries and removed a dependency that blocked the new client version.',
-      'Listed and tested every place that publishes a message.',
-      'Rolled out through development, test, staging and production.',
-      'Named each service in the Kafka dashboard, so its traffic can be identified.',
-    ],
-    choices: [
-      'One flag per service and environment, so any step could be reversed without a code change.',
-      'The producer is rebuilt after a process fork, because the native client does not survive one.',
-      'Unsupported options are logged and dropped, because raising an error would lose the message.',
-    ],
-    caption: 'The publishing path after the migration.',
-    nodes: { a: ['Service A', '', 0, 0], b: ['Service B', '', 1, 0], c: ['Service C', '', 2, 0], l: ['Shared library', 'feature flag', 1, 1], o: ['Old client', 'the way back', 0.35, 2, true], n: ['New native client', '', 1.65, 2], k: ['Kafka', '', 1, 3] },
-    links: [['a', 'l'], ['b', 'l'], ['c', 'l'], ['l', 'o', 'flag off'], ['l', 'n', 'flag on'], ['o', 'k'], ['n', 'k']],
-  },
-  {
-    slug: 'sign-in-security', title: 'Sign-in and account security', when: 'Sep 2025 to Dec 2026', status: 'Released, with the SSO group setting in acceptance testing',
-    line: 'Bot protection, one-time SSO tokens, and machine accounts that sign requests instead of using passwords.',
-    tech: ['Ruby on Rails', 'SAML 2.0', 'OpenID Connect', 'JWT', 'HMAC', 'Redis', 'React'],
-    need: 'Sign-in needed stronger controls without breaking single sign-on, mobile users or other services.',
-    built: [
-      'Bot protection: reCAPTCHA v3 on web sign-in.',
-      'Audit and limits: logging on sign-in, and a limit on device sessions per user.',
-      'One-time SSO token: single use, short-lived, sent in a POST body, never cached or logged.',
-      'Service accounts: machine sign-in with a signed request instead of a password, with replay protection, rate limits and instant revocation.',
-      'SSO group setting: a login no longer overwrites a user group that an admin has set.',
-    ],
-    choices: [
-      'A service account can never be an admin.',
-      'The new SSO setting refuses no login that worked before.',
-    ],
-    caption: 'Sign-in paths I added or hardened.',
-    nodes: { b: ['Browser', '', 0, 0], i: ['Identity provider', 'SAML or OIDC', 1, 0], m: ['Machine client', 'signed request', 2, 0], u: ['User service', 'sign-in, SSO, service sessions', 1, 1], r: ['Redis', 'one-time tokens, limits', 0, 2], p: ['PostgreSQL', 'users and devices', 1, 2], c: ['Company service', 'SSO settings', 2, 2] },
-    links: [['b', 'u', 'one-time token'], ['i', 'u'], ['m', 'u', 'HMAC'], ['u', 'r'], ['u', 'p'], ['u', 'c']],
-  },
-  {
-    slug: 'bulk-upload', title: 'Bulk upload for users, groups and roles', when: 'Jun to Aug 2026', status: 'Upload flow and role worker complete in development',
-    line: 'An orchestrator splits a CSV into batches, and Kafka workers create the records.',
-    tech: ['Java', 'Spring Boot', 'Kafka', 'Keycloak', 'Liquibase', 'Helm', 'ArgoCD', 'Jenkins'],
-    need: 'Admins had no way to create roles, groups and users in bulk on the new platform. I built this with a teammate.',
-    built: [
-      'Built the upload orchestrator, which splits a file into batches and tracks status.',
-      'Built the role worker, and set up the user and group workers.',
-      'Moved common worker code into a shared module.',
-      'Added token checks on incoming calls and configurable sign-in for outgoing calls.',
-      'Set up deployment files, secrets, database scripts and pipelines for all four services.',
-    ],
-    choices: [
-      'Search first, then create or update, so the same file can be uploaded again safely.',
-      'Permission and group updates run in parallel. A counter publishes one final result per row.',
-      'Only server errors are retried.',
-    ],
-    caption: 'Bulk upload flow. Dashed boxes have their base setup only.',
-    nodes: { a: ['Admin', 'uploads a CSV file', 1, 0], o: ['Upload orchestrator', 'batches and status', 1, 1], r: ['Role worker', 'complete', 0, 2], g: ['Group worker', 'base setup', 1, 2, true], u: ['User worker', 'base setup', 2, 2, true], s: ['User management service', '', 1, 3] },
-    links: [['a', 'o'], ['o', 'r', 'Kafka'], ['o', 'g', 'Kafka'], ['o', 'u', 'Kafka'], ['r', 's'], ['g', 's'], ['u', 's']],
-  },
-  {
-    slug: 'contact-graph', title: 'Contact master data on a graph database', when: 'Jan to Oct 2026', status: 'Released, including the production data migration',
-    line: 'Contacts linked to carriers, customers, suppliers and places in Neo4j, kept in step with PostgreSQL.',
-    tech: ['Java', 'Spring Boot', 'Neo4j', 'Cypher', 'PostgreSQL', 'Kafka'],
-    need: 'Contacts had limited links to carriers, customers, suppliers and locations. A new master keeps them in a graph. I was one of several main contributors.',
-    built: [
-      'APIs to link and unlink contacts with carriers, customers, suppliers and locations.',
-      'Search filters for tags, working hours and every linked type, with include and exclude options.',
-      'Bulk upload, bulk update and bulk delete.',
-      'Two-way sync between PostgreSQL and Neo4j, and the one-time migration script.',
-      'A fix that stops a sync from deleting contact and product links.',
-      'Autocomplete endpoints for locations, cities, parties and products.',
-    ],
-    choices: [
-      'The sync compares old and new values inside one graph query. Unchanged records are never touched, so their links survive.',
-      'Duplicates are blocked by a database constraint, because checks in code cannot stop two messages racing.',
-    ],
-    caption: 'The contact master and its sync with the older store.',
-    nodes: { s: ['Contact screens', '', 1, 0], c: ['Contact API', 'search, link, bulk', 0, 1], p: ['Party API', '', 1, 1], l: ['Location API', '', 2, 1], n: ['Neo4j', 'contact graph', 1, 2], w: ['Sync worker', 'compares, then applies', 1, 3], d: ['PostgreSQL', 'older services', 2, 3] },
-    links: [['s', 'c'], ['s', 'p'], ['s', 'l'], ['c', 'n'], ['p', 'n'], ['l', 'n'], ['n', 'w'], ['w', 'd']],
-  },
-  {
-    slug: 'identity-platform', title: 'Designs for a new identity platform', when: 'Nov 2025 to Jun 2026', status: 'Design documents, migration not finished',
-    line: 'How to replace a live user service without losing a change or breaking a customer login.',
-    tech: ['Debezium', 'Kafka', 'Java', 'Keycloak', 'SAML 2.0', 'OpenID Connect'],
-    need: 'A legacy user service was to be replaced by a Java service with Keycloak. Data had to stay in step during the move, and customer single sign-on had to keep working.',
-    built: [
-      'Data sync design: a change-capture tool reads the old database log and publishes to Kafka. A worker applies each change to the new service, with retries and a dead-letter queue.',
-      'SSO migration design: current and target login flows, a three-step plan per company, a rollback for each step and a list of open risks.',
-    ],
-    choices: [
-      'Messages are keyed by user, so changes to one user stay in order.',
-      'I chose a short configuration change on the customer side over a hidden proxy, because the proxy would have weakened replay checks.',
-      'Old and new sessions run side by side, so services can move one at a time.',
-    ],
-    caption: 'The data sync design.',
-    nodes: { o: ['Old user service', 'Rails, PostgreSQL', 0, 0], d: ['Debezium', 'reads the database log', 1, 0], k: ['Kafka', 'keyed by user', 2, 0], w: ['Sync worker', 'retry with backoff', 2, 1], n: ['New user service', 'Java, Keycloak', 1, 1], q: ['Dead-letter queue', '', 2, 2] },
-    links: [['o', 'd'], ['d', 'k'], ['k', 'w'], ['w', 'n'], ['w', 'q', 'after retries']],
-  },
-  {
-    slug: 'platform-upgrades', title: 'Platform upgrades', when: 'Jan 2025 to Feb 2026', status: 'Completed',
-    line: 'Two core services moved to Kubernetes, PostgreSQL 16 and, for one of them, Ruby 3.4.',
-    tech: ['Kubernetes', 'ArgoCD', 'Helm', 'PostgreSQL', 'Ruby', 'AWS', 'Azure'],
-    need: 'Two core services ran on an old hosting platform, an old database version and, for one of them, an old Ruby version. I handled the application side, working with an infrastructure team.',
-    built: [
-      'Kubernetes: set up the service for every environment with GitOps deployment, and tuned database pool sizes. The first production switch was rolled back over a redirect problem, then completed.',
-      'PostgreSQL 13 to 16: stress tests, then the upgrade from lower environments to production.',
-      'Ruby 2.7 to 3.4: fixed shared libraries, tests, Redis calls, SMS and Kafka publishing. One rollback, then a second successful rollout.',
-      'Load balancer: helped move traffic behind a web firewall and an application load balancer.',
-      'Internal login: moved the internal SSO app from one identity provider to another.',
-    ],
-    choices: [
-      'I traced a Kafka failure on the new Ruby version to how the old client forwards keyword arguments, and patched that one method.',
-      'Services now reach databases by DNS name, so a later switch needs no address change.',
-      'Dependent services were tested and signed off before each production step.',
-    ],
-    caption: 'The service after the upgrades.',
-    nodes: { g: ['Git repository', 'deployment settings', 0, 0], a: ['ArgoCD', 'GitOps sync', 1, 0], l: ['Load balancer', 'web firewall', 0, 1], s: ['Service on Kubernetes', 'Ruby 3.4', 1, 1], p: ['PostgreSQL 16', '', 1, 2] },
-    links: [['g', 'a'], ['a', 's'], ['l', 's'], ['s', 'p', 'DNS name']],
-  },
-  {
-    slug: 'test-coverage', title: 'Test automation and coverage', when: '2024 to 2026', status: 'Running nightly, with follow-up work open',
-    line: 'A nightly pipeline that builds, tests and reports real coverage for 13 services.',
-    tech: ['Jenkins', 'JaCoCo', 'RSpec', 'Docker', 'Kubernetes'],
-    need: 'A coverage job for a group of services never gave a usable report. It found no tests, reported success when services failed, and could not merge results from several pods.',
-    built: [
-      'Rebuilt the pipeline for 13 services. Each night it builds, deploys, runs the tests, merges coverage and publishes one report per service.',
-      'Added API integration tests for two core services, based on coverage gaps. Reported coverage rose from 73% to about 94% in one, and from 74% to 83% in the other.',
-      'Fixed a build fault that showed failing tests as passing.',
-      'Wrote automated tests alongside my features.',
-    ],
-    choices: [
-      'Coverage is collected when a pod shuts down, so no new cluster access was needed.',
-      'The build is marked unstable when a service drops out or tests do not run, instead of passing quietly.',
-    ],
-    caption: 'The coverage pipeline.',
-    nodes: { n: ['Nightly job', 'services and branches', 0, 0], t: ['Test environment', 'coverage builds', 1, 0], a: ['API tests', '', 2, 0], f: ['File storage', 'raw data per pod', 2, 1], m: ['Merge step', 'joins all pods', 1, 1], r: ['Reports', 'one per service', 0, 1] },
-    links: [['n', 't'], ['a', 't'], ['t', 'f'], ['f', 'm'], ['m', 'r']],
-  },
-  {
-    slug: 'customer-data', title: 'Customer data, landing pages and company access', when: 'Jul 2024 to Jul 2025', status: 'Released',
-    line: 'My first projects: customers created automatically, and a better first screen after sign-in.',
-    tech: ['Ruby on Rails', 'SQS', 'PostgreSQL', 'Elasticsearch', 'React'],
-    need: 'My first projects covered customer data quality and what a user sees after signing in.',
-    built: [
-      'Automatic customer creation: when a shipment arrives with an unknown customer, the system creates the customer and links it.',
-      'Bulk customer API, with duplicate prevention for customer IDs.',
-      'Default landing page: users can choose where they land, within what their license allows.',
-      'Parent and child companies: chosen users can switch between a parent company and its children.',
-      'Address export: fixed duplicate report emails, added customer names, and gave exports their own queue.',
-    ],
-    choices: [
-      'Customer creation runs in the background, so shipment creation does not wait for it.',
-      'After a design review, I reused an existing message instead of adding a new one. That kept the API fast.',
-      'Company switching is off unless a user group grants it.',
-    ],
-    caption: 'Automatic customer creation.',
-    nodes: { s: ['Shipment API', '', 0, 0], q: ['Message queue', 'existing message', 1, 0], w: ['Worker', '', 2, 0], c: ['Company service', 'creates the customer', 2, 1], u: ['Shipment updated', 'customer linked', 1, 1] },
-    links: [['s', 'q'], ['q', 'w'], ['w', 'c'], ['c', 'u']],
-  },
-];
-
-export const resume = {
-  summary: 'Software engineer with 2.5+ years of experience in Java backend and AI automation. Builds MCP server integrations and AI agents with Claude for debugging, UAT and test automation. Hands-on with Spring Boot, Kafka, PostgreSQL, Kubernetes, AWS and Azure, including a Kafka streaming platform processing 100K+ events per second.',
-  jobs: [
-    {
-      title: 'Software Engineer', org: 'FourKites, Chennai', when: 'Jul 2024 to present',
-      groups: [
-        ['AI and automation', [
-          'Developed MCP server integrations with Claude Desktop in Java and Python, building an AI automation platform that streamlines engineering workflows and automates demo setup.',
-          'Built an RCA bot that investigates newly filed bugs against the relevant repo, logs and internal context, cutting manual triage time.',
-          'Built a UAT agent that verifies changes against product acceptance criteria, reducing manual approvals before release.',
-          'Built an agent that generates test-automation pull requests directly from code changes.',
-          'Built a Jira test case generator that writes test cases from tickets and attaches them.',
-        ]],
-        ['Java, distributed systems and performance', [
-          'Designed and implemented a Kafka streaming platform processing 100K+ events per second, with optimized partitioning, schema evolution, consumer scaling, retry handling and AKHQ observability.',
-          'Designed the HLD and LLD for a re-architected bulk user upload using Java virtual threads and Kafka, replacing a sequential model that took about 30 minutes per full file.',
-          'Engineered event-driven microservices with retries, dead-letter queues and circuit breakers.',
-          'Improved API performance by 75% with Redis caching, PostgreSQL query optimization, asynchronous processing and connection pooling.',
-          'Improved backend and database performance by 30%, reducing server costs by profiling slow queries, memory usage and caching layers.',
-        ]],
-        ['Ownership, migrations and system design', [
-          'Module owner of the core user, company and location services, responsible for authentication, authorization, customer management and address data on a logistics platform used by Fortune 500 companies.',
-          'Led a Ruby 2.7.7 to 3.4.5 migration across 14+ dependent services and 5 shared gems, reducing security vulnerabilities by 99.6%.',
-          'Migrated a backend service from Elastic Beanstalk to EKS, including connection-pool tuning and JMeter load testing.',
-          'Executed a zero-downtime PostgreSQL 13 to 16 upgrade for two production databases, using parallel instances and a DNS cutover.',
-          'Executed a zero-downtime Elasticsearch migration of 10TB+ of production data with a double-write, single-read strategy.',
-          'Authored HLD and LLD documents for 5+ new features, presenting trade-offs before implementation.',
-        ]],
-        ['Cloud, data and observability', [
-          'Implemented ArgoCD-based GitOps deployment for Kubernetes applications.',
-          'Built monitoring with SigNoz, Prometheus, Grafana, OpenTelemetry and CloudWatch dashboards.',
-          'Developed Airflow orchestration pipelines and integrated Snowflake data pipelines for analytics and reporting.',
-        ]],
-        ['Mentoring', ['Mentored interns through the codebase, architecture and best practices, helping them ship production code within their first few weeks.']],
-      ],
-    },
-    {
-      title: 'Software Engineer Intern (Full-Stack)', org: 'FourKites, Chennai', when: 'Jun 2023 to Jun 2024',
-      groups: [['', [
-        'Developed backend services and REST APIs with Java, Spring Boot and Ruby on Rails, and contributed to frontend features.',
-        'Improved automation test coverage of Tier-1 services from 10% to 97%.',
-        'Cut deployment time from 45 minutes to 8 by optimizing Jenkins and Docker pipelines.',
-        'Developed an alerting chatbot that reduced operational overhead by 45% and minimized false-positive alerts.',
-        'Reduced production bugs by 30% through testing, debugging and code quality improvements.',
-        'Implemented core components with Pub-Sub, Singleton and Circuit Breaker patterns, and distributed tracing with Jaeger.',
-      ]]],
-    },
-  ],
-  skills: [
-    ['AI and automation', 'MCP (Model Context Protocol), Claude, AI agent integrations'],
-    ['Languages', 'Java, Python, Ruby, SQL'],
-    ['Backend', 'Spring Boot, Ruby on Rails, Hibernate, JPA, REST APIs, OAuth, JMS, virtual threads'],
-    ['Architecture', 'Microservices, event-driven architecture, distributed systems, HLD and LLD'],
-    ['Databases', 'PostgreSQL, MySQL, MongoDB, DynamoDB, Neo4j, Redis, Elasticsearch, Snowflake, Redshift'],
-    ['Messaging', 'Kafka (Streams, Connect), AKHQ, Schema Registry, SQS'],
-    ['Cloud', 'AWS (Lambda, EC2, S3, EKS, CloudWatch, SNS, API Gateway, RDS, IAM), Azure (AKS, Service Bus, Monitor, Log Analytics), Kubernetes, Docker, Helm, Terraform'],
-    ['Delivery and monitoring', 'GitHub Actions, Jenkins, ArgoCD, Airflow, SigNoz, Prometheus, Grafana, OpenTelemetry, Jaeger, JMeter'],
-    ['Testing', 'JUnit, Mockito, Pytest'],
-  ],
-  education: ['B.Tech., Information Technology', 'Sri Krishna College of Engineering and Technology, Coimbatore', '2020 to 2024'],
-  awards: [
-    ['Winner, Smart India Hackathon', 'Ministry of Culture, 2022'],
-    ['Winner, One Step Adoption Hackathon', 'FourKites'],
-    ['TiE Appathon National Hackathon', 'TiE University, 2022'],
-  ],
-};
