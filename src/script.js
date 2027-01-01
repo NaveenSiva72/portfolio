@@ -90,6 +90,7 @@ const ease = v => 1 - (1 - v) ** 3;
 const blocks = [...document.querySelectorAll('[data-move], [data-leave]')].map(el => ({ el, leave: !!el.dataset.leave, dir: el.dataset.leave || el.dataset.move, y: 0 }));
 const sections = [...document.querySelectorAll('main > section')];
 const links = [...document.querySelectorAll('header nav a')];
+const topName = document.querySelector('.name'), bigName = document.querySelector('.big');
 let lastView = '';
 
 function moveBlocks() {
@@ -114,6 +115,7 @@ function moveBlocks() {
     b.el.style.transform = x || y ? `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)` : 'none';
     b.el.style.opacity = o.toFixed(3);
   }
+  topName.classList.toggle('show', bigName.getBoundingClientRect().bottom < topName.closest('header').offsetHeight + 10);
   let now = sections[0].id;
   tops.forEach((t, i) => { if (t < H * .45) now = sections[i].id; });
   if (left < 20) now = sections.at(-1).id;

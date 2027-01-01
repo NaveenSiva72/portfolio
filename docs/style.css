@@ -21,6 +21,9 @@ header { position: sticky; top: 0; z-index: 5; background: var(--bg); transition
 .bar { max-width: 1160px; margin: 0 auto; padding: 12px var(--side); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .name { padding: 10px 0; font-weight: 600; font-size: 19px; text-decoration: none; }
 .name span { color: var(--accent); }
+/* The top name waits until the big one has scrolled away */
+.js .name { opacity: 0; visibility: hidden; transform: translateY(22px); transition: opacity .35s ease, transform .45s var(--out), visibility 0s .45s; }
+.js .name.show { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
 .tools, .wide { display: flex; align-items: center; gap: clamp(14px, 2.2vw, 30px); }
 header nav a { padding: 10px 0; font-size: 16px; font-weight: 500; text-decoration: none; transition: color .25s ease; }
 header nav a:hover, header nav a[aria-current] { color: var(--accent); }
@@ -117,6 +120,7 @@ h5 { font-size: 18px; line-height: 1.4; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .up, .rise, .hexin, .picin { animation: none; }
+  .js .name { transform: none; transition: none; }
 }
 @media print {
   #trail, header, .actions { display: none; }

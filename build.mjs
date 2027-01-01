@@ -44,7 +44,7 @@ const html = `<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
-<script>try{if(localStorage.theme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<script>document.documentElement.classList.add('js');try{if(localStorage.theme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
 <script src="script.js" defer></script>
 </head>
 <body>
